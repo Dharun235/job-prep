@@ -1,0 +1,4 @@
+# Your personal notes, contacts and documents. Never in git.
+/private/
+*.pdf
+.DS_Store
