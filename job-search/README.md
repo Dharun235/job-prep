@@ -9,4 +9,5 @@
 | [people.md](people.md) | People I know: referrals, conversion, advice |
 | [programs.md](programs.md) | Jobbsprånget, university mentorship, Arbetsförmedlingen |
 | [networking.md](networking.md) | Referral ask, coffee chats, market intel |
+| [events.md](events.md) | Hackathons, fairs, meetups; turning contacts into connections |
 | [stages.md](stages.md) | Interview stages and how to prepare for each |

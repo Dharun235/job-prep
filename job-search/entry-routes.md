@@ -18,7 +18,7 @@ Most "Computer Vision Engineer" or "Robotics Engineer" postings want 3+ years or
 | Startups (Sweden/EU) | Small CV/robotics teams | computer vision, robotics |
 | Research institutes | RISE, Fraunhofer, TNO | research engineer |
 | Recruiter inbound | LinkedIn search | keywords in headline + "Open to work" |
-| Events / hackathons | CHARM, meetups, sponsor companies | follow up within 24 h |
+| Events / hackathons | CHARM, meetups, sponsor companies | follow up within 24 h ([events.md](events.md)) |
 | India | Freshers / new-grad roles | graduate engineer trainee, associate engineer, SDE I |
 
 ## Titles to search now
