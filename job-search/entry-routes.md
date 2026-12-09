@@ -1,6 +1,6 @@
 # Entry routes (new grad)
 
-"Computer Vision Engineer" or "Robotics Engineer" postings mostly want 3+ years or a PhD. Get in through the routes below, then move into CV/robotics after 1–2 years.
+Most "Computer Vision Engineer" or "Robotics Engineer" postings want 3+ years or a PhD. Junior ones exist but are fewer. Apply to both: field roles and broader roles.
 
 - **Apply:** 0–3 years asked, you match ~60%.
 - **Skip:** senior, lead, staff, principal; 5+ years.
@@ -21,12 +21,18 @@
 | Events / hackathons | CHARM, meetups, sponsor companies | follow up within 24 h |
 | India | Freshers / new-grad roles | graduate engineer trainee, associate engineer, SDE I |
 
-## Titles: now vs later
+## Titles to search now
 
-| Now (0–2 yrs) | After 1–2 yrs |
+- **In your field** (add "junior", "graduate" or "entry"): computer vision, perception, robotics software, machine vision, ML engineer
+- **Close to it:** software engineer (perception/autonomy), simulation engineer, test/verification engineer (HIL/SIL), embedded/C++ developer at a robotics company
+- **Broad:** junior software engineer, junior consultant, graduate trainee, research engineer
+
+## Typical moves after 1–2 years
+
+| From | To |
 |---|---|
-| Junior/Graduate Software Engineer | Computer Vision Engineer |
-| Junior Consultant | Robotics Software Engineer |
-| Test / Verification Engineer | Perception Engineer |
-| Graduate trainee | ML Engineer |
-| Research Engineer | Controls Engineer |
+| Test / verification at a robotics or automotive company | Robotics software, perception |
+| Software engineer on a perception or autonomy team | Computer vision, perception |
+| Consultant placed on a CV/robotics project | Same field, at the client or a product company |
+| Graduate trainee | Pick a rotation in vision, robotics or controls |
+| Research engineer | ML or computer vision engineer |
